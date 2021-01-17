@@ -227,6 +227,7 @@ Welcome to the liteQuizApp wiki!
 **Result:** The system redirects to the main page.
 
 ***
+## Endpoints and exceptions
 
 | Use-case      | Method | Endpoint       | Description  | Exception  |
 |---------------|:------:|:--------------:|:------------:|:----------:|
