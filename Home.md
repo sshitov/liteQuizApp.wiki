@@ -229,13 +229,14 @@ Welcome to the liteQuizApp wiki!
 ***
 
 | Use-case      | Method | Endpoint       | Description  | Exception  |
-|: ------------:|:------:|:--------------:|:------------:|:----------:|
+|---------------|:------:|:--------------:|:------------:|:----------:|
 | UC.LQA-01     | GET    | /dictionaries  | Returns all records about categories, questions, and answers from the database  | Not provided  |
 | UC.LQA-01     | GET    | /category      | Returns all records about categories from the database  | Not provided  |
-| UC.LQA-05     | GET    | /category/{id} | Description  | Exception  | 
-| UC.LQA-02     | PUT    | /category      | Description  | Exception  | 
-| UC.LQA-05     | POST   | /category/{id} | Description  | Exception  | 
-| UC.LQA-08     | DELETE | /category/{id} | Description  | Exception  | 
+| UC.LQA-05     | GET    | /category/{id} | Return the category record by id  | Throw an exception 404 Not Found in case that the category is not found. | 
+| UC.LQA-02     | PUT    | /category      | Add a new category record in the database  | Throw an exception 400 Bad Request in case that the category doesn't have the name.  | 
+| UC.LQA-05     | POST   | /category/{id} | Update the category record by id  | 1. Throw an exception 404 Not Found in case that the category is not found.
+2. Throw an exception 400 Bad Request in case that the category doesn't have the name.  | 
+| UC.LQA-08     | DELETE | /category/{id} | Delete the category record by id  | Throw an exception 404 Not Found in case that the category is not found.  | 
 
 | UC.LQA-01     | GET    | /category      | Description  | Exception  |
 | UC.LQA-05     | GET    | /category/{id} | Description  | Exception  | 
