@@ -21,9 +21,13 @@ Welcome to the liteQuizApp wiki!
 1. A: open dictionaries section
 2. S: show basic auth window
 3. A: enter correct login and password in basic auth window
+
 **Result:** the table with data about categories, questions, and answers is displayed
+
 **Alternative scenario:**
+
 3a. Enter incorrect login and password in basic auth window
+
 **Result:** System redirects to the 403 Forbidden page
 
 **UC.LQA-02:** The administrator can create a new category
