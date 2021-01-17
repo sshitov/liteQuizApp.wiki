@@ -50,6 +50,7 @@ Welcome to the liteQuizApp wiki!
 **Alternative scenario:**
 5a: A: didn't fill the question name field and\or didn't select the category for the question and push the save button
 Result: The system shows the message that the field(s) is required and don't add the question record in the database.
+
 **UC.LQA-04:** The administrator can create a new answer
 **Role:** The administrator
 **Main scenario:**
