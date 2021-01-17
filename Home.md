@@ -8,6 +8,7 @@ Welcome to the liteQuizApp wiki!
 
 ## Scenarios
 **Legend:**
+
 **A** – Administrator
 
 **U** – User
