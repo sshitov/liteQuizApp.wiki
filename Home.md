@@ -229,7 +229,7 @@ Welcome to the liteQuizApp wiki!
 ***
 
 | Use-case      | Method | Endpoint       | Description  | Exception  |
-|: -----------: |:------:|:--------------:|:------------:|:----------:|
+|: ------------:|:------:|:--------------:|:------------:|:----------:|
 | UC.LQA-01     | GET    | /dictionaries  | Returns all records about categories, questions, and answers from the database  | Not provided  |
 | UC.LQA-01     | GET    | /category      | Returns all records about categories from the database  | Not provided  |
 | UC.LQA-05     | GET    | /category/{id} | Description  | Exception  | 
