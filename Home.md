@@ -9,8 +9,11 @@ Welcome to the liteQuizApp wiki!
 ## Scenarios
 **Legend:**
 **A** – Administrator
+
 **U** – User
+
 **S** – System
+
 **UC.LQA-01:** The administrator can view the table with data about categories, questions, and answers.
 **Role:** The administrator
 **Main scenario:**
