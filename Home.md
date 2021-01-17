@@ -228,8 +228,18 @@ Welcome to the liteQuizApp wiki!
 
 ***
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Use-case      | Method | Endpoint       | Description  | Exception  |
+| ------------- |:------:|:--------------:|:------------:|:----------:|
+| UC.LQA-01     | GET    | /dictionaries  | Returns all records about categories, questions, and answers from the database  | Exception  |
+| UC.LQA-01     | GET    | /category      | Description  | Exception  |
+| UC.LQA-05     | GET    | /category/{id} | Description  | Exception  | 
+| UC.LQA-02     | PUT    | /category      | Description  | Exception  | 
+| UC.LQA-05     | POST   | /category/{id} | Description  | Exception  | 
+| UC.LQA-08     | DELETE | /category/{id} | Description  | Exception  | 
+
+
+
+
+
+
+
