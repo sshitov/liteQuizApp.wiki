@@ -2,7 +2,7 @@ Welcome to the liteQuizApp wiki!
 
 # Use-cases
 ## Scheme
-[Use-cases scheme](https://monosnap.com/file/eJrTiFi0tmUHldY5pruz3VUObBpVxy)
+![Use-cases scheme](https://monosnap.com/file/eJrTiFi0tmUHldY5pruz3VUObBpVxy)
 
 ***
 
