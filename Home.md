@@ -4,6 +4,8 @@ Welcome to the liteQuizApp wiki!
 ## Scheme
 [Use-cases scheme](https://monosnap.com/file/eJrTiFi0tmUHldY5pruz3VUObBpVxy)
 
+![lqaUCDiargam](https://user-images.githubusercontent.com/53571364/106399238-7dfaf400-6428-11eb-873a-ccc076f7ff02.jpg)
+
 
 ***
 
