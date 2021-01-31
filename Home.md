@@ -1,5 +1,27 @@
 Welcome to the liteQuizApp wiki!
 
+# Database schema
+
+![DBScheme](https://user-images.githubusercontent.com/53571364/106399443-ac2d0380-6429-11eb-8a12-c81fbae3a70b.jpg)
+
+# Classes Diagrams
+
+## 1. Entity classes diagram
+
+![ENTITY_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399309-e77b0280-6428-11eb-9b51-9a2c0106283a.png)
+
+## 2. Service classes diagram
+
+![SERVICE_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399339-15f8dd80-6429-11eb-9002-3e39f216e5ad.png)
+
+## 3. Repository classes diagram
+
+![REPOSITORY_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399386-58bab580-6429-11eb-8450-a0e1076377f8.png)
+
+## 4. Common application classes diagram
+
+![LiteQuizApplication_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399411-8a338100-6429-11eb-8223-20006d6485c0.png)
+
 # Use-cases
 ## Scheme
 
