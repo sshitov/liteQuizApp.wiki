@@ -270,10 +270,10 @@ Welcome to the liteQuizApp wiki!
 | UC.LQA-04     | PUT    | /answer      | Add a new answer record in the database  | Throw an exception 400 Bad Request in case that the answer doesn't have the name.  | 
 | UC.LQA-07     | POST   | /answer/{id} | Update the answer record by id  | Throw an exception 404 Not Found in case that the answer is not found. Throw an exception 400 Bad Request in case that the answer doesn't have the name.  | 
 | UC.LQA-10     | DELETE | /answer/{id} | Delete the answer record by id | Throw an exception 404 Not Found in case that the answer is not found. | 
-| UC.LQA-11, UC.LQA-13  | GET    | /      | Return the main page with the category list | Throw an exception 404 Not Found in case that the category is not found.  |
+| UC.LQA-11, UC.LQA-13  | GET    | /      | Return the main page with the category list | Not provided  |
 | UC.LQA-11     | GET    | /{category id}/quiz | Return the start quiz page  | Throw an exception 404 Not Found in case that the category is not found.  | 
-| UC.LQA-11     | PUT    | /{category id}/quiz/{question id}  | Return the page contain question and answers related to the question  | Throw an exception 404 Not Found in case that the category is not found. Throw an exception 404 Not Found in case that the category is not found. | 
-| UC.LQA-12     | POST   | /{category id}/quiz/result | Return the result page | Throw an exception 404 Not Found in case that the category is not found.  | 
+| UC.LQA-11     | GET    | /{category id}/quiz/{question id}  | Return the page contain question and answers related to the question  | Throw an exception 404 Not Found in case that the category is not found. Throw an exception 404 Not Found in case that the question is not found. | 
+| UC.LQA-12     | GET   | /{category id}/quiz/result | Return the result page | Throw an exception 404 Not Found in case that the category is not found.  | 
 
 
 
