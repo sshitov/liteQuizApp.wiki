@@ -2,7 +2,7 @@ Welcome to the liteQuizApp wiki!
 
 # Database schema
 
-![DBScheme](https://user-images.githubusercontent.com/53571364/106399443-ac2d0380-6429-11eb-8a12-c81fbae3a70b.jpg)
+![DBScheme](https://user-images.githubusercontent.com/53571364/106591105-ea780f00-655e-11eb-9cf1-2aeb89ada2e6.jpg)
 
 # Classes Diagrams
 
