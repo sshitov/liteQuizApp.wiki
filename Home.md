@@ -20,7 +20,7 @@ Welcome to the liteQuizApp wiki!
 
 ## 4. Common application classes diagram
 
-![LiteQuizApplication_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399411-8a338100-6429-11eb-8223-20006d6485c0.png)
+![LiteQuizApplication_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/113273712-98950080-92e5-11eb-8679-f13ec933fc7f.png)
 
 # Use-cases
 ## Scheme
