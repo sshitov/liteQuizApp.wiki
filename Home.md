@@ -8,11 +8,11 @@ Welcome to the liteQuizApp wiki!
 
 ## 1. Entity classes diagram
 
-![ENTITY_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399309-e77b0280-6428-11eb-9b51-9a2c0106283a.png)
+![ENTITY_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/113271059-caf12e80-92e2-11eb-9e24-fc7be8b5591c.png)
 
 ## 2. Service classes diagram
 
-![SERVICE_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399339-15f8dd80-6429-11eb-9002-3e39f216e5ad.png)
+![SERVICE_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/113271111-d6dcf080-92e2-11eb-9903-515d74478292.png)
 
 ## 3. Repository classes diagram
 
