@@ -252,28 +252,31 @@ Welcome to the liteQuizApp wiki!
 ***
 ## Endpoints and exceptions
 
-| Use-case      | Method | Endpoint       | Description  | Exception  |
-|---------------|:------:|:--------------:|:------------:|:----------:|
-| UC.LQA-01     | GET    | /dictionaries  | Returns all records about categories, questions, and answers from the database  | Not provided  |
-| UC.LQA-01     | GET    | /category      | Returns all records about categories from the database  | Not provided  |
-| UC.LQA-05     | GET    | /category/{id} | Return the category record by id  | Throw an exception 404 Not Found in case that the category is not found. | 
-| UC.LQA-02     | PUT    | /category      | Add a new category record in the database  | Throw an exception 400 Bad Request in case that the category doesn't have the name.  | 
-| UC.LQA-05     | POST   | /category/{id} | Update the category record by id  | Throw an exception 404 Not Found in case that the category is not found. Throw an exception 400 Bad Request in case that the category doesn't have the name.  | 
-| UC.LQA-08     | DELETE | /category/{id} | Delete the category record by id  | Throw an exception 404 Not Found in case that the category is not found.| 
-| UC.LQA-01     | GET    | /question      | Returns all records about questions from the database  | Not provided  |
-| UC.LQA-06     | GET    | /question/{id} | Return the category record by id  | Throw an exception 404 Not Found in case that the question is not found.| 
-| UC.LQA-03     | PUT    | /question      | Add a new question record in the database  | Throw an exception 400 Bad Request in case that the question doesn't have the name. | 
-| UC.LQA-06     | POST   | /question/{id} | Update the question record by id  | Throw an exception 404 Not Found in case that the question is not found.  Throw an exception 400 Bad Request in case that the question doesn't have the name.  | 
-| UC.LQA-09     | DELETE | /question/{id} | Delete the question record by id  | Throw an exception 404 Not Found in case that the question is not found.| 
-| UC.LQA-01     | GET    | /answer      | Returns all records about answers from the database  | Not provided  |
-| UC.LQA-07     | GET    | /answer/{id} | Return the answer record by id  | Throw an exception 404 Not Found in case that the answer is not found.  | 
-| UC.LQA-04     | PUT    | /answer      | Add a new answer record in the database  | Throw an exception 400 Bad Request in case that the answer doesn't have the name.  | 
-| UC.LQA-07     | POST   | /answer/{id} | Update the answer record by id  | Throw an exception 404 Not Found in case that the answer is not found. Throw an exception 400 Bad Request in case that the answer doesn't have the name.  | 
-| UC.LQA-10     | DELETE | /answer/{id} | Delete the answer record by id | Throw an exception 404 Not Found in case that the answer is not found. | 
-| UC.LQA-11, UC.LQA-13  | GET    | /      | Return the main page with the category list | Not provided  |
-| UC.LQA-11     | GET    | /{category id}/quiz | Return the start quiz page  | Throw an exception 404 Not Found in case that the category is not found.  | 
-| UC.LQA-11     | GET    | /{category id}/quiz/{question id}  | Return the page contain question and answers related to the question  | Throw an exception 404 Not Found in case that the category is not found. Throw an exception 404 Not Found in case that the question is not found. | 
-| UC.LQA-12     | GET   | /{category id}/quiz/result | Return the result page | Throw an exception 404 Not Found in case that the category is not found.  | 
+| Use-case      | Method | Endpoint       | Description  |
+|---------------|:------:|:--------------:|:------------:|
+| UC.LQA-01     | GET    | /admin/category   | Return all categories from the database  | 
+| UC.LQA-05     | GET    | /admin/category/{id} | Return the category record by id  | 
+| UC.LQA-02    | GET    | /admin/category/create | Return category create page  | 
+| UC.LQA-02     | PUT    | /admin/category/create | Add a new category record in the database  | 
+| UC.LQA-05    | GET    | /admin/category/{id}/update | Return category update page  | 
+| UC.LQA-05     | POST   | /admin/category/{id}/update | Update the category record by id  | 
+| UC.LQA-08     | DELETE | /admin/category/{id}/delete | Delete the category record by id  | 
+| UC.LQA-01     | GET    | /admin/question      | Return all questions from the database  | 
+| UC.LQA-06     | GET    | /admin/question/{id} | Return the category record by id  |  
+| UC.LQA-03     | GET    | /admin/question/create | Return question create page  | 
+| UC.LQA-03     | PUT    | /admin/question/create | Add a new question record in the database  | 
+| UC.LQA-06     | GET    | /admin/question/{id}/update | Return question update page  | 
+| UC.LQA-06     | POST   | /admin/question/{id}/update | Update the question record by id  | 
+| UC.LQA-09     | DELETE | /admin/question/{id}/delete | Delete the question record by id  | 
+| UC.LQA-01     | GET    | /admin/answer        | Return all answers from the database  | 
+| UC.LQA-07     | GET    | /admin/answer/{id}   | Return the answer record by id  |  
+| UC.LQA-04     | GET    | /admin/answer/create | Return answer create page  | 
+| UC.LQA-04     | PUT    | /admin/answer/create | Add a new answer record in the database  | 
+| UC.LQA-07     | GET    | /admin/answer/{id}/update | Return answer update page  | 
+| UC.LQA-07     | POST   | /admin/answer/{id}/update | Update the answer record by id  | 
+| UC.LQA-10     | DELETE | /admin/answer/{id}/delete | Delete the answer record by id | 
+| UC.LQA-11, UC.LQA-13  | GET    | /, /index  | Return the main page | 
+
 
 
 
