@@ -12,15 +12,15 @@ Welcome to the liteQuizApp wiki!
 
 ## 2. Service classes diagram
 
-![SERVICE_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/113272649-823a7500-92e4-11eb-8f61-0a3a2706179a.png)
+![service](https://user-images.githubusercontent.com/53571364/142922172-75285617-6c5b-4cb2-9871-b06e5b7d913f.png)
 
-## 3. Repository classes diagram
+## 3. Controller classes diagram
 
-![REPOSITORY_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/106399386-58bab580-6429-11eb-8450-a0e1076377f8.png)
+![controller](https://user-images.githubusercontent.com/53571364/142922234-74ee4d6c-b198-4edd-8894-26033e687d9a.png)
 
 ## 4. Common application classes diagram
 
-![LiteQuizApplication_s_Class_Diagram](https://user-images.githubusercontent.com/53571364/113273712-98950080-92e5-11eb-8679-f13ec933fc7f.png)
+![rinIT](https://user-images.githubusercontent.com/53571364/142922284-1f61d363-af7d-4e3f-85f8-3f26de939bca.png)
 
 # Use-cases
 ## Scheme
